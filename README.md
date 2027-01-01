@@ -1,6 +1,6 @@
-# C Programming Interview Practice
+# C Programming Practice
 
-A collection of C programming examples and interview-preparation questions, organised into topic-based folders for easier learning and revision.
+A collection of C programming examples and questions, organised into topic-based folders for easier learning and revision.
 
 ## Repository Structure
 
